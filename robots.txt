@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://viko-renovate-and-sell.onrender.com/sitemap.xml
