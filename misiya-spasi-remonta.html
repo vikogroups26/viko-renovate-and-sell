@@ -11,9 +11,9 @@
 <body><main>
 <header class="brand"><a href="/">VIKO GROUPS</a><span class="small">Игра от хората на обекта</span></header>
 <ol class="steps" aria-label="Етапи на играта"><li data-step="1">Оглед</li><li data-step="2">В багажника!</li><li data-step="3">Преди и след</li></ol>
-<section id="intro" class="card brief"><p class="eyebrow">Интерактивен оглед</p><h1>Мисия: Спаси ремонта.</h1><p>Бай Мога каза „без пари, до петък“ и вече поръчва полилей. Преди да почне, влизаш ти. Намери три проблема, после реши кои „гениални“ идеи на Бай Мога отиват в багажника.</p><div class="row"><button id="start" type="button" class="cta">Влез в апартамента</button><span class="note">Без таймер. Без регистрация.</span></div></section>
+<section id="intro" class="card brief"><p class="eyebrow">Интерактивен оглед</p><h1>Мисия: Спаси ремонта.</h1><p>„До петък е готово“, вика Бай Мога. Още не е влязъл в апартамента. Влез ти, намери трите проблема и реши кои от идеите му да оставиш в багажника.</p><div class="row"><button id="start" type="button" class="cta">Влез в апартамента</button><span class="note">Без таймер. Без регистрация.</span></div></section>
 <section id="inspect" class="card level" hidden aria-labelledby="inspect-title">
-<p class="eyebrow">Етап 1 · Оглед</p><h2 id="inspect-title" class="focusable" tabindex="-1">Какво крие стаята?</h2><p>Докосни трите маркирани места. Бай Мога вече е нарекъл всяко от тях „козметика“.</p>
+<p class="eyebrow">Етап 1 · Оглед</p><h2 id="inspect-title" class="focusable" tabindex="-1">Какво крие стаята?</h2><p>Натисни трите кръгчета. Според Бай Мога всичко е „за едно минаване с боята“.</p>
 <div class="room">
 <svg viewBox="0 0 640 416" aria-hidden="true" fill="none" xmlns="http://www.w3.org/2000/svg"><defs><pattern id="brick" width="72" height="32" patternUnits="userSpaceOnUse"><path d="M0 0h72v32H0zM0 16h72M36 0v16M0 16v16" stroke="#af9272" stroke-opacity=".35" stroke-width="1"/></pattern><pattern id="floor" width="100" height="29" patternUnits="userSpaceOnUse"><path d="M0 29h100M44 0L30 29" stroke="#83644d" stroke-opacity=".5" stroke-width="1.5"/></pattern></defs>
 <path d="M0 0h640v416H0z" fill="#dbba88"/><path d="M5 6h516v275H5z" fill="#e2c99d"/><path d="M5 6h516v275H5z" fill="url(#brick)" opacity=".42"/><path d="M521 6l116 57v246l-116-28z" fill="#bb976f"/><path d="M521 6l116 57v246l-116-28z" fill="url(#brick)" opacity=".55"/>
@@ -32,7 +32,7 @@
 <div class="info" id="inspect-info" aria-live="polite"><div><strong id="clue-title">Търси на прозореца, на стената и по пода.</strong><span id="clue-text"></span><span class="banter" id="clue-joke"></span></div></div>
 <ul id="found" class="labels" aria-label="Намерени следи"></ul><div class="row"><button class="cta" id="to-budget" type="button" disabled>Намерени: 0 от 3</button></div></section>
 <section id="budget" class="card level" hidden aria-labelledby="budget-title">
-<p class="eyebrow">Етап 2 · Чистка на „гениални“ идеи</p><h2 id="budget-title" class="focusable" tabindex="-1">В багажника!</h2><p>Бай Мога ти подава по една идея. Остави полезните в ремонта и прибери останалите в багажника. Полилеят вече е запалил аварийните.</p>
+<p class="eyebrow">Етап 2 · Идеите на Бай Мога</p><h2 id="budget-title" class="focusable" tabindex="-1">В багажника!</h2><p>Бай Мога реди идеи една след друга. Кое върши работа и кое връщаме в багажника?</p>
 <div class="game-stage"><div class="ticket-bar"><span id="trunk-count">Идея 1 от 6</span><div class="dots" id="trunk-dots" aria-hidden="true"></div></div>
 <div class="proposal" id="trunk-card"><span class="proposal-symbol" id="trunk-symbol" aria-hidden="true"></span><div><h3 id="trunk-title" tabindex="-1" class="focusable"></h3><p id="trunk-line"></p></div></div>
 <div class="trunk-actions"><button type="button" class="cta" id="pick-keep">Остава в ремонта</button><button type="button" class="light trunk-btn" id="pick-trunk">В багажника!</button></div>
@@ -46,14 +46,14 @@
 <script>
 'use strict';
 const by=id=>document.getElementById(id);
-const clues={damp:['Влага под прозореца','Запис: първо виж откъде идва влагата, после мисли за боя.','Бай Мога: „Това е цвят. Мокро градинско зелено.“'],wire:['Стара инсталация','Запис: електротехник проверява инсталацията. Нищо не разглобяваме на огледа.','Бай Мога: „Работи. Поне миналата седмица.“'],floor:['Подут под','Запис: проверява се причината и състоянието на основата преди новата настилка.','Бай Мога: „С килим ще е идеално равно.“']};
+const clues={damp:['Влага под прозореца','Първо виж откъде идва влагата. Боята може да почака.','Бай Мога: „Не е мухъл, бе. Боята е такава.“'],wire:['Стара инсталация','За старата инсталация викни електротехник. На огледа не отваряй таблото.','Бай Мога: „Работи. Поне вчера работеше.“'],floor:['Надигната настилка','Намери причината, преди да сложиш нова настилка.','Бай Мога: „Метни един килим. Кой ти гледа отдолу?“']};
 const ideas=[
- ['💡','Полилеят е първи.','Бай Мога: „Като светне, течът ще изглежда скъп.“',false,'Полилеят не оправя теча. Само му прави по-добро осветление.'],
- ['💧','Намираме откъде идва влагата.','Бай Мога: „Ама аз вече отворих боята!“',true,'Боята да почака. Влагата не си тръгва от учтивост.'],
- ['📏','Проверяваме основата под пода.','Бай Мога: „Дюшеме с релеф. Бутиково.“',true,'Първо проверка, после настилка. „3D под“ не е нужно да е буквално.'],
- ['🧶','Хвърляме килим върху подутината.','Бай Мога: „Проблем ли? Аз виждам уют.“',false,'Килимът е свидетел, не инженер. Подът си остава подут.'],
- ['⚡','Викаме електротехник за проверка.','Бай Мога: „Няма нужда. И лампата ми намигва.“',true,'Ако лампата намигва, не значи, че те харесва. Нека я види специалист.'],
- ['🎨','Замазваме петното преди да видим причината.','Бай Мога: „Два слоя и никой нищо не е видял.“',false,'След следващия дъжд петното се връща. И то без да иска разрешение.']
+ ['🪟','Слагаме перде пред петното.','Бай Мога: „Няма теч, ако не го виждаш.“',false,'Пердето скрива петното. Дъждът обаче не е разбрал за ремонта.'],
+ ['💧','Намираме откъде идва влагата.','Бай Мога: „Ама аз вече отворих боята!“',true,'Боята да почака. Първо спираме теча.'],
+ ['📏','Проверяваме защо се е надигнала настилката.','Бай Мога: „Е, малко се е вдигнало. Стаята диша.“',true,'Първо намираме причината. Иначе ще сменяме и новата настилка.'],
+ ['🧶','Слагаме килим върху надигнатото.','Бай Мога: „Пусни прахосмукачката да го заобикаля.“',false,'Килимът скрива проблема, докато някой не се спъне в него.'],
+ ['⚡','Викаме електротехник за проверка.','Бай Мога: „Тя лампата си премигва от години.“',true,'Нека я погледне електротехник. Премигването не е гаранция.'],
+ ['🧾','Даваме една обща цена, без разбивка.','Бай Мога: „Всичко е включено. Само не питай кое.“',false,'Напиши отделно труда и материалите. Иначе „всичко“ значи различно за всеки.']
 ];
 let found=new Set(),phase='intro',index=0,score=0,locked=false,marks=[];
 const targets=[...document.querySelectorAll('.target')],stepEls=[...document.querySelectorAll('.steps li')];
@@ -85,13 +85,13 @@ function choose(keep){
  if(ok)score++;
  marks[index]=ok?'good':'miss';by('trunk-card').dataset.pick=keep?'keep':'trunk';dots();
  by('pick-keep').disabled=by('pick-trunk').disabled=true;
- by('trunk-stamp').textContent=ok?(keep?'Остава.':'В багажника.'):'Добър опит. Бай Мога спори.';
+ by('trunk-stamp').textContent=ok?(keep?'Остава.':'В багажника.'):'Бай Мога те убеди. Я виж защо не става.';
  by('trunk-joke').textContent=quip;by('trunk-feedback').classList.toggle('miss',!ok);
  by('trunk-feedback').hidden=false;by('trunk-next').textContent=index===ideas.length-1?'Виж истинския ремонт':'Следваща идея';
  by('trunk-next').hidden=false;by('trunk-next').focus({preventScroll:true});
 }
 function finish(){
- by('done-summary').textContent=score+' от '+ideas.length+' добри решения. '+(score>=5?'Бай Мога прибра полилея. Доброволно. Почти.':'Бай Мога си иска полилея обратно. Ще трябва да почака.');
+ by('done-summary').textContent=score+' от '+ideas.length+' добри решения. '+(score>=5?'Бай Мога прибра пердето. И без това нямаше корниз.':'Бай Мога още пита кой ще плати пердето.');
  by('share-status').hidden=true;by('share-draft').hidden=true;show('done');
 }
 targets.forEach((b)=>b.addEventListener('click',()=>openClue(b.dataset.clue,b)));
