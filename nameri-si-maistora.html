@@ -1,80 +1,112 @@
-<!doctype html>
-<html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#122a32"><title>Намери си майстора | VIKO Groups</title>
-<meta name="description" content="10 забавни ситуации от реалния живот на ремонтите. Миниигра от VIKO Groups.">
-<meta property="og:title" content="Намери си майстора | VIKO Groups"><meta property="og:description" content="10 ситуации. От „до петък“ до „само още един контакт“.">
-<style>
-*{box-sizing:border-box}html{background:#122a32;color:#fff4db;font-family:system-ui,-apple-system,Arial,sans-serif;font-size:16px}body{margin:0;min-height:100vh;background:radial-gradient(ellipse at 86% 16%,#274f50 0,transparent 58%),#122a32}a,button{font:inherit}button{cursor:pointer}button:focus-visible,a:focus-visible,h1:focus-visible,h2:focus-visible{outline:3px solid #f38e54;outline-offset:4px}button:disabled{cursor:default}[hidden]{display:none!important}.frame{max-width:980px;margin:auto;padding:17px 20px 34px}.head{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:8px 0 16px}.logo{color:inherit;text-decoration:none;font-size:1rem;font-weight:850;letter-spacing:.11em}.sound{border:1px solid #adc1b4;background:transparent;color:#fff4db;min-height:44px;padding:8px 12px;font-weight:650}.intro{background:#fff1d2;color:#182f36;display:grid;grid-template-columns:1.55fr 1fr;min-height:435px;overflow:hidden;border:1px solid #859c90}.copy{padding:42px 44px}.eyebrow{font-size:.875rem;letter-spacing:.09em;font-weight:800;text-transform:uppercase;margin:0 0 12px;color:#8a381a}.intro h1,h2,.big{font-family:Georgia,serif;font-weight:400;line-height:1}.intro h1{font-size:clamp(3.35rem,7.3vw,6.1rem);letter-spacing:-.05em;margin:0 0 20px}.intro p,.result p{max-width:47ch}.intro .fine{font-size:.9rem;margin:14px 0 0;color:#3b4d46}.mainbtn,.secondary,.other{min-height:48px;display:inline-flex;align-items:center;justify-content:center;text-align:center;padding:11px 17px;border:1px solid #162e36;font-weight:750;text-decoration:none}.mainbtn{background:#f6a15f;color:#172e36;box-shadow:3px 3px 0 #172e36}.mainbtn:hover{background:#ffc486}.secondary{background:transparent;color:#172e36}.other{background:#233e44;color:#fff2d6}.board{position:relative;background:#b9d1a2;color:#173335;display:grid;place-items:center;min-height:200px;background-image:linear-gradient(to right,#93b397 1px,transparent 1px),linear-gradient(to bottom,#93b397 1px,transparent 1px);background-size:27px 27px}.board svg{width:min(90%,310px);height:auto;padding:12px}.label{position:absolute;bottom:15px;left:15px;background:#fff2d6;border:1px solid #173335;padding:6px 10px;font-size:.83rem;font-weight:750}.card{background:#fff1d2;color:#172e36;border:1px solid #859c90;padding:26px 34px 30px}.quiz-info{display:flex;justify-content:space-between;gap:12px;align-items:center;font-size:.9rem;font-weight:800;margin-bottom:8px}.progress{display:grid;grid-template-columns:repeat(10,1fr);gap:4px;margin-bottom:24px}.tile{height:8px;background:#d9cfb8}.tile.done{background:#50735d}.tile.active{background:#bc5b31}.quiz h2,.result h2{font-size:clamp(2rem,4.7vw,3.8rem);letter-spacing:-.032em;margin:0 0 10px}.prompt{margin:0 0 18px;font-size:1.04rem;line-height:1.5}.options{display:grid;gap:8px}.answer{border:1px solid #4d675d;color:#172e36;background:#fffae9;display:grid;grid-template-columns:25px 1fr;gap:9px;text-align:left;align-items:start;min-height:51px;padding:11px 13px}.answer:hover:not(:disabled){background:#e8efdb}.answer .letter{font-weight:850;color:#466557}.answer.right{background:#d9ebcb;border:2px solid #37604c;padding:10px 12px}.answer.wrong{background:#f9e1d3;border:2px solid #9c4729;padding:10px 12px}.feedback{margin-top:13px;border-left:4px solid #547961;padding:8px 12px;background:#e5eedc;line-height:1.42}.feedback.missed{border-color:#9c4729;background:#f8e7d5}.feedback p{margin:4px 0 0}.bottom,.result-buttons,.lead{display:flex;gap:9px;flex-wrap:wrap;margin-top:16px}.result .eyebrow{margin-bottom:5px}.big{font-size:3.3rem;color:#824423;margin:0 0 12px;font-variant-numeric:tabular-nums}.lead{border-top:1px solid #b6b197;padding-top:16px}.lead a{font-size:.95rem}.foot{padding:14px 0 0;color:#d9e3cb;font-size:.85rem}#share-text{width:min(100%,470px);padding:10px;color:#172e36;background:#fffef6;border:1px solid #4d675d;margin-top:12px}.status{margin-top:9px}
-@media(max-width:680px){.frame{padding:12px 12px 24px}.intro{grid-template-columns:1fr}.copy{padding:26px 20px 23px}.board{min-height:128px}.board svg{width:148px;padding:0;margin:6px auto}.label{font-size:.75rem;bottom:8px;left:8px}.card{padding:19px 15px 23px}.quiz h2,.result h2{font-size:clamp(1.95rem,8vw,3rem)}.progress{margin-bottom:18px}}
-@media(max-width:360px){.intro h1{font-size:2.9rem}.lead a{width:100%}}
-</style></head><body>
-<div class="frame"><header class="head"><a class="logo" href="/">VIKO GROUPS</a><button type="button" class="sound" id="sound" aria-pressed="false">Звук: изкл.</button></header>
-<main>
-<section class="intro" id="intro"><div class="copy"><p class="eyebrow">Миниигра от VIKO Groups</p><h1>Намери си<br>майстора.</h1><p>Клиентът казва „само един контакт“. Майсторът казва „до петък“. Какво може да се обърка?</p><button class="mainbtn" type="button" id="start">Започни играта</button><p class="fine">10 ситуации · без регистрация · без таймер</p></div>
-<div class="board" aria-hidden="true"><svg viewBox="0 0 260 195" role="presentation" fill="none" stroke="#173335" stroke-width="4" stroke-linejoin="round"><path fill="#fff1d2" d="M56 16h142v159H56z"/><path fill="#ffc47d" d="M83 29V17a14 14 0 0 1 14-14h60a14 14 0 0 1 14 14v12z"/><path d="M78 64l9 9 18-21m-27 53 9 9 18-21m-27 53 9 9 18-21M125 66h47m-47 41h47m-47 41h47" stroke-linecap="round"/><path fill="#ed9364" d="M191 118l17-17 42 43-17 17z"/><path fill="#fff1d2" d="M178 130l13-12 42 43-12 12-29-9z"/></svg><span class="label">Мярка два пъти, оферта веднъж.</span></div></section>
-<section class="card quiz" id="quiz" hidden aria-labelledby="question"><div class="quiz-info"><span id="round"></span><span id="score"></span></div><div class="progress" id="progress" aria-hidden="true"></div><p class="eyebrow" id="tag"></p><h2 id="question" tabindex="-1"></h2><p class="prompt" id="scene"></p><div class="options" id="answers" role="group" aria-label="Избери отговор"></div><div class="feedback" id="feedback" role="status" hidden><strong id="feedbackTitle"></strong><p id="feedbackText"></p></div><div class="bottom"><button class="mainbtn" id="next" type="button" hidden>Следваща ситуация</button></div></section>
-<section class="card result" id="result" hidden aria-labelledby="resultTitle"><p class="eyebrow">Твоят резултат</p><h2 id="resultTitle" tabindex="-1"></h2><div class="big" id="total"></div><p id="ending"></p><div class="result-buttons"><button class="mainbtn" id="restart" type="button">Още веднъж</button><button class="secondary" id="share" type="button">Копирай резултата</button></div><p class="status" id="share-status" role="status" hidden></p><input id="share-text" type="text" readonly aria-label="Текст за споделяне" hidden>
-<div class="lead"><a class="secondary" href="https://forms.gle/F3M1PKhpbJUGBRSU6">Планирам ремонт</a><a class="other" id="trade" href="https://wa.me/359879464649">Майстор съм с опит</a></div></section>
-<noscript><p>За да играеш, включи JavaScript в браузъра.</p></noscript>
-</main><footer class="foot">Хумор за ремонтите. Уважение към хората, които ги правят.</footer></div>
+<!doctype html><html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#172e39"><title>Майстор Всичко Мога | VIKO Groups</title><meta name="description" content="Тичай с Майстор Всичко Мога. Прескачай контактите и разбивай картонените стени. Миниигра на VIKO Groups."><style>
+*{box-sizing:border-box}[hidden]{display:none!important}html{background:#172e39;color:#fff4d8;font:16px/1.45 system-ui,-apple-system,Arial,sans-serif}body{margin:0}main{width:min(950px,100%);margin:auto;padding:16px 18px 26px}.brand{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.brand a{color:inherit;text-decoration:none;font-weight:840;letter-spacing:.1em}.eyebrow{margin:0;color:#ffbe7a;font-size:.86rem;font-weight:850;letter-spacing:.095em;text-transform:uppercase}.game-title{font:400 clamp(2.45rem,6.6vw,4.7rem)/.97 Georgia,serif;letter-spacing:-.04em;margin:4px 0 8px}p{margin:5px 0 12px}.intro{max-width:62ch}.stage{position:relative;background:#f7e5b7;border:2px solid #e6c982;border-radius:4px;overflow:hidden}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:700/315}.pillars{display:flex;gap:12px;justify-content:space-between;padding:8px 10px;background:#ffeac4;color:#172e39;font-weight:850;font-variant-numeric:tabular-nums}.say{display:flex;align-items:center;min-height:55px;gap:9px;padding:8px 10px;background:#fff2da;color:#172e39;font-weight:800;border-top:1px solid #ac8971}.say::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#c9542e}.say p{margin:0}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.key,.primary,.quiet,.links a{font:inherit;font-weight:800;min-height:46px;cursor:pointer;border:1px solid #f3d9aa;border-radius:4px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;background:#314f58;color:#fff7e4}.key{min-height:51px;touch-action:manipulation}.hit,.primary{background:#ffb66d;color:#172e39;border-color:#ffb66d}.key:disabled{opacity:.55;cursor:default}.quiet{background:transparent}.row,.links{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:11px 0}.hint{font-size:.9rem;color:#ffe8b8}.result{padding:10px 12px;margin:12px 0 0;background:#fff0ce;color:#172e39;border-left:5px solid #ef864c}.result h2{margin:0;font:400 2rem/1.08 Georgia,serif}.result p{margin:4px 0}.result .links a{font-size:.9rem}.links a,.secondary-link{color:#fff4d8}.secondary-link:hover{color:#ffc383}button:focus-visible,a:focus-visible{outline:3px solid #ffd783;outline-offset:3px}kbd{font-size:.9em}
+@media(max-width:620px){main{padding:10px 10px 18px}.game-title{font-size:clamp(2rem,8vw,3rem)}.intro{margin-bottom:8px;font-size:.93rem}.brand{margin-bottom:9px}.say{min-height:48px}.row .primary{flex:1}.pillars{font-size:.91rem;padding:6px 9px}.hint{margin-top:5px}}
+</style></head><body><main>
+<header class="brand"><a href="/">VIKO GROUPS</a><button type="button" class="quiet" id="sound" aria-pressed="false">Глас: изкл.</button></header>
+<p class="eyebrow">Миниигра «Намери си майстора»</p><h1 class="game-title">Майстор Всичко Мога</h1>
+<p class="intro">Прескачай контактите. Разбивай <strong>картонените</strong> стени. И не вярвай на човек, който дава оферта, докато тича.</p>
+<div class="stage"><div class="pillars"><span id="score">Точки: 0</span><span id="time">25 сек.</span></div>
+<canvas id="board" width="700" height="315" aria-label="Аркадна игра с тичащ майстор; контактите са препятствия, а картонът носи точки.">Играта изисква браузър с Canvas.</canvas>
+<div class="say" aria-live="polite"><p id="quote">„Без пари! Всичко мога!“</p></div></div>
+<div class="controls"><button type="button" class="key" id="jump" disabled>Скочи</button><button type="button" class="key hit" id="hit" disabled>Чук!</button></div>
+<div class="row"><button type="button" class="primary" id="go">Пусни майстора</button><button type="button" class="quiet" id="pause" hidden>Пауза</button></div>
+<p class="hint">На компютър: <kbd>интервал</kbd> за скок, <kbd>Х</kbd> за чук. На телефон: двата големи бутона. Това е анимация, не съвет за истински ремонти.</p>
+<section class="result" id="result" aria-live="polite" hidden><h2 id="rank"></h2><p id="record"></p><div class="links"><a id="trade" href="https://wa.me/359879464649">Майстор съм с опит</a><a href="https://forms.gle/F3M1PKhpbJUGBRSU6">Планирам ремонт</a></div></section>
+<a class="secondary-link" href="/nameri-si-maistora-viktorina.html">Предпочиташ въпросите? Играй викторината</a>
+<noscript><p>За да играеш, включи JavaScript.</p></noscript></main>
 <script>
 'use strict';
-const rounds = [["ЦЕНА И ОБХВАТ","Двама души, една цена.","Клиентът казва „ремонт“. Майсторът казва „труд“. И двамата кимат. Кое идва след това?",["Купуваме плочки, пък после ще ги броим.","Уточняваме труд, материали и извозване поотделно.","Чакаме някой да каже „то се подразбира“."],1,"Точно. „Ремонт“ не е списък с дейности. Когато офертата казва кое е включено, и двете страни знаят за какво се разбират."],["СРОК","„До петък е готово.“","Звучи чудесно. Само че никой не е казал кога идват плочките.",["Уточняваме дата за старт, доставка и последователност.","Броим само петъците, в които всичко върви по план.","Резервираме гости за петък вечер."],0,"Датата е полезна, когато знаем от какво зависи. Материалите и етапите са част от разговора за срока."],["ОПИТ","Перфектната профилна снимка.","Един кандидат праща снимка с винтоверт. Друг показва сходен обект. Как продължаваме?",["Избираме винтоверта. Има хубав калъф.","Броим колко удивителни има в съобщението.","Искаме примери от сходна работа и уточняваме ролята му."],2,"Сходният опит казва повече от обещанието „правя всичко“. Важно е да знаем и какво точно е изпълнил човекът."],["ОГЛЕД","Банята има тайна.","На снимка изглежда суха. На оглед има петно в съседната стая.",["Искаме проверка на причината, преди да решим какво сменяме.","Избираме по-тъмни плочки. Няма да личи.","Обявяваме, че петното е част от дизайна."],0,"Не покриваме проблем, който не разбираме. Ако причината не е ясна, първо насочваме към подходящ специалист."],["ПРОМЕНИ","„Само още едно контактче.“","На третия ден се появяват и ниша, и две лампи. Какво правим преди работа?",["Броим ги за подарък от вселената.","Записваме промените и уточняваме ефекта върху цена и срок.","Оставяме ги за последния разговор. Там става по-интересно."],1,"Допълнителната работа е нормална. Изненадата накрая не е. Уточняваме я, преди да започнем."],["МОНТАЖ","Новата врата опира.","Съвсем нова е, но затварянето звучи като репетиция за рок концерт.",["Боядисваме ръба. С още два слоя ще се оправи.","Затваряме по-силно, за да свикне.","Виждаме къде опира и проверяваме касата и пантите."],2,"Първо установяваме причината. Не режем новото крило само защото опира."],["ДОСТАВКА","Кухнята пристигна. Почти.","Има кашон №1, №2 и №4. Монтажът е утре сутрин.",["Проверяваме комплектовката и потвърждаваме липсите преди монтажа.","Приемаме, че №3 е митологично число.","Слагаме №4 два пъти."],0,"Една проверка на кашоните спестява празно посещение и на клиента, и на монтажника."],["ДОВЕРИЕ","„Офертата ми е в гласовото.“","След 11 минути аудио все още не знаеш кой купува материалите.",["Пускаме гласовото на двойна скорост.","Искаме кратко писмено обобщение какво влиза и какво не.","Пращаме обратно 12 минути, за да е честно."],1,"Достатъчни са няколко ясни реда. Важното е после и двамата да могат да се върнат към същата уговорка."],["ПРИЕМАНЕ","Чисто е. Готово ли е?","Майсторът прибира инструментите, клиентът още не е пробвал нищо.",["Снимаме само от хубавия ъгъл.","Казваме „изглежда добре“ и бягаме към асансьора.","Минаваме заедно по уговореното и записваме оставащото."],2,"Краткото приемане на място показва какво е готово и какво остава. Следващият разговор е по-лесен."],["КОМЕНТАРИТЕ","„За тая цена няма да намерите човек.“","Появява се коментар под поста. Какво отговаря VIKO?",["„Нека уточним задачата и бюджета. После виждаме дали си пасваме.“","„Пишете ни пак след три политически мандата.“","„Коментирал сте, значи утре сте на обекта.“"],0,"Цената и очакванията се уточняват за конкретна работа. Професионалистът и клиентът трябва да могат спокойно да кажат и „не“."]];
-const el = id => document.getElementById(id);
-let index=0,score=0,locked=false,phase='intro',soundOn=false,audio;
-const results=[
- ['Чирак с мерак','Нищо страшно. И опитните са почвали с „то е само за един ден“. Следващия път започни със списък, не с обещание.'],
- ['Почти бригадир','Хващаш повечето капани. Остава онзи последен: какво точно означава „включено“?'],
- ['Бригадир на ясните уговорки','При теб „ще се разберем“ е начало на разговор, не край. Такива ремонти си пожелаваме.']
-];
-function beep(kind){
- if(!soundOn)return;
- try{
-  const A=window.AudioContext||window.webkitAudioContext;if(!A)return;
-  audio ||= new A(); if(audio.state==='suspended')audio.resume().catch(()=>{});
-  const now=audio.currentTime;
-  const chords=kind==='ok'?[440,659]:kind==='no'?[294,220]:[392,523];
-  chords.forEach((hz,i)=>{const o=audio.createOscillator(),g=audio.createGain(),t=now+i*0.095;o.type='sine';o.frequency.value=hz;g.gain.setValueAtTime(0.001,t);g.gain.exponentialRampToValueAtTime(.07,t+.016);g.gain.exponentialRampToValueAtTime(.001,t+.16);o.connect(g);g.connect(audio.destination);o.start(t);o.stop(t+.17);});
- }catch{}
+const by=id=>document.getElementById(id), c=by('board').getContext('2d');
+const W=700,H=315,P=118,FLOOR=246,LIMIT=25;
+const phrases=['Без пари! Всичко мога!','Тук всичко мога!','До петък е готово!','Това е само едно контактче!','И това ли било включено?'];
+const waves=[[1,'box'],[2.8,'socket'],[4.45,'box'],[6.1,'socket'],[7.7,'box'],[9.35,'socket'],[10.9,'box'],[12.55,'box'],[14.15,'socket'],[15.75,'box'],[17.45,'socket'],[19,'box'],[20.55,'socket'],[22.1,'box']];
+const colors={ink:'#253545',paper:'#f9e9c2',green:'#556e62',orange:'#e88e49',apricot:'#ffc075'};
+let status='idle',elapsed=0,score=0,y=0,vy=0,swing=0,flash=0,spawned=0,last=0,objs=[],dust=[],voice=false,clip,ac=null,voiceTick=0;
+function say(line){by('quote').textContent='„'+line+'“';}
+function sound(kind){if(!voice)return;try{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac ||= new A();if(ac.state==='suspended')ac.resume().catch(()=>{});const t=ac.currentTime;const o=ac.createOscillator(),g=ac.createGain();o.type=kind==='hit'?'triangle':'sine';o.frequency.setValueAtTime(kind==='hit'?180:510,t);o.frequency.exponentialRampToValueAtTime(kind==='hit'?65:330,t+.1);g.gain.setValueAtTime(.055,t);g.gain.exponentialRampToValueAtTime(.001,t+.15);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.16);}catch{}}
+function speak(i){
+ say(phrases[i]);if(!voice)return;
+ if (clip && !clip.paused) clip.pause();
+ try{const s=window.speechSynthesis;const bg=s?.getVoices().find(v=>/^bg/i.test(v.lang));if(bg){s.cancel();const u=new SpeechSynthesisUtterance(phrases[i]);u.lang='bg-BG';u.voice=bg;u.rate=1.03;u.pitch=1.13;s.speak(u);return;}}catch{}
+ try{clip=new Audio('/assets/viko-run-voice-'+i+'.mp3');clip.volume=.69;clip.play().catch(()=>{});}catch{}
 }
-function view(which){for(const id of ['intro','quiz','result'])el(id).hidden=id!==which;phase=which;}
+function hud(){by('score').textContent='Точки: '+score;by('time').textContent=Math.max(0,Math.ceil(LIMIT-elapsed))+' сек.';}
+function reset(){elapsed=score=y=vy=swing=flash=spawned=voiceTick=0;objs=[];dust=[];last=0;status='running';by('result').hidden=true;by('go').hidden=true;by('pause').hidden=false;by('pause').textContent='Пауза';by('jump').disabled=by('hit').disabled=false;hud();speak(0);}
+function togglePause(){if(status==='running'){status='paused';by('pause').textContent='Продължи';by('jump').disabled=by('hit').disabled=true;}else if(status==='paused'){status='running';last=0;by('pause').textContent='Пауза';by('jump').disabled=by('hit').disabled=false;}}
+function finish(){status='done';by('pause').hidden=true;by('go').hidden=false;by('go').textContent='Още един курс';by('jump').disabled=by('hit').disabled=true;by('result').hidden=false;by('rank').textContent=score>=16?'Бригадир на картона':score>=7?'Майстор на втория опит':'Чирак с големи обещания';by('record').textContent=score+' точки. „Тук всичко мога“ е реплика, не оферта.';say('И това ли било включено?');}
+function jump(){if(status==='running'&&y===0){vy=-530;sound('jump');}}
+function hit(){if(status!=='running'||swing>.10)return;swing=.36;sound('hit');
+ const o=objs.find(o=>!o.done&&o.kind==='socket'&&o.x-P>0&&o.x-P<120);
+ if(o)say('Контактът: „Не съм пирон!“');}
+function burst(x,y){for(let i=0;i<11;i++)dust.push({x,y,vx:(i-5)*43,vy:-115-i*9,life:.46,color:i%2?'#e98a4f':'#fcce71'});}
+function update(dt){
+ elapsed+=dt;
+ if(elapsed>=LIMIT){elapsed=LIMIT;hud();finish();return;}
+ const remain=Math.ceil(LIMIT-elapsed)+' сек.';if(by('time').textContent!==remain)by('time').textContent=remain;
+ if(y<0||vy<0){y+=vy*dt;vy+=1190*dt;if(y>=0){y=0;vy=0;}}
+ swing=Math.max(0,swing-dt);flash=Math.max(0,flash-dt);
+ const speed=274+elapsed*2;
+ while(spawned<waves.length&&elapsed>=waves[spawned][0]){objs.push({x:W+32,kind:waves[spawned][1],done:false});spawned++;}
+ for(const o of objs){
+  const before=o.x;o.x-=speed*dt;
+  if(o.done)continue;
+  if(o.kind==='box'&&o.x>P-8&&o.x<P+119&&swing>.028&&y>-85){o.done=true;score+=2;burst(o.x,FLOOR-38);say('Картонът падна. Сметката остана.');hud();}
+  if(o.kind==='socket'&&before>P+17&&o.x<=P+17){o.done=true;if(y<-34){score++;say('Контактът оцеля. И бюджетът засега.');}else{flash=.38;score=Math.max(0,score-1);say('Контактът: „Прескочи ме, шефе!“');}hud();}
+ }
+ objs=objs.filter(o=>o.x>-85);
+ for(const d of dust){d.x+=d.vx*dt;d.y+=d.vy*dt;d.vy+=380*dt;d.life-=dt;}dust=dust.filter(d=>d.life>0);
+ const spoken=elapsed>18?2:elapsed>8?1:0;
+ if(spoken>voiceTick){voiceTick=spoken;speak(spoken===1?1:2);}
+}
+function xy(x,y,w,h,fill,stroke){c.fillStyle=fill;c.fillRect(x,y,w,h);if(stroke){c.strokeStyle=stroke;c.lineWidth=2;c.strokeRect(x,y,w,h);}}
+function line(points,color,width=2){c.strokeStyle=color;c.lineWidth=width;c.lineCap='round';c.lineJoin='round';c.beginPath();points.forEach(([x,y],i)=>i?c.lineTo(x,y):c.moveTo(x,y));c.stroke();}
+function dot(x,y,r,fill,stroke){c.beginPath();c.arc(x,y,r,0,Math.PI*2);c.fillStyle=fill;c.fill();if(stroke){c.strokeStyle=stroke;c.lineWidth=2;c.stroke();}}
+function paintWorker(){
+ c.save();const gait=status==='running'?Math.sin(elapsed*18):.3;
+ c.translate(P,FLOOR+y+Math.abs(gait)*-3);
+ dot(12,2,9,'#79614d22');
+ line([[-11,-49],[-21+gait*13,-24],[-26-gait*12,-5]],colors.ink,12);
+ line([[14,-49],[25-gait*14,-22],[27+gait*12,-5]],colors.ink,12);
+ line([[-28-gait*12,-5],[-11-gait*12,-5]],'#493632',9);
+ line([[25+gait*12,-5],[39+gait*12,-5]],'#493632',9);
+ xy(-23,-92,50,48,'#ec944e',colors.ink);xy(-10,-78,33,33,'#315565',colors.ink);
+ line([[-10,-93],[-7,-68],[9,-68],[14,-94]],'#315565',6);xy(-2,-66,12,10,'#f8ce81');
+ dot(0,-111,23,'#d58c60',colors.ink);dot(19,-108,6,'#d58c60');
+ c.beginPath();c.arc(-2,-118,23,Math.PI,0);c.lineTo(27,-118);c.closePath();c.fillStyle='#ffbe53';c.fill();c.strokeStyle=colors.ink;c.lineWidth=2;c.stroke();
+ line([[-30,-117],[31,-117]],'#a4532d',5);
+ dot(9,-110,2.4,colors.ink);line([[5,-100],[16,-99],[19,-104]],colors.ink,2.5);
+ line([[-18,-83],[-31+gait*5,-71],[-19+gait*6,-62]],'#8f533a',9);
+ const arm=swing>0?(swing/.36*1.65-1.1):-.75+gait*.20;
+ c.save();c.translate(22,-82);c.rotate(arm);line([[0,0],[24,3],[32,0]],'#9e5d40',10);
+ line([[32,3],[52,3]],'#85573e',7);xy(47,-9,16,24,'#788d8a',colors.ink);c.restore();
+ c.restore();
+}
+function backdrop(){
+ xy(0,0,W,H,'#f2d69f');
+ for(let i=0;i<5;i++){const y=33+i*43;line([[0,y],[W,y]],'#d6ad7b',1.5);for(let x=-(Math.floor(elapsed*34)%130)-130+(i%2)*65;x<W;x+=130)line([[x,y],[x,y+43]],'#d6ad7b',1.2);}
+ xy(0,203,W,42,'#e5bf89');line([[0,202],[W,202]],'#8f674d',2);
+ xy(0,FLOOR,W,H-FLOOR,'#52736d');
+ line([[0,FLOOR],[W,FLOOR]],colors.ink,3);
+ for(let x=-(Math.floor(elapsed*95)%96);x<W;x+=96){xy(x,282,37,4,'#78978a');line([[x+58,254],[x+38,274]],'#3c5a54',2);}
+}
 function render(){
- locked=false;
- const [tag,title,scene,answers]=rounds[index];
- el('round').textContent='Ситуация '+(index+1)+' от '+rounds.length;
- el('score').textContent='Точки: '+score;
- el('tag').textContent=tag;el('question').textContent=title;el('scene').textContent=scene;
- el('feedback').hidden=true;el('next').hidden=true;
- el('progress').replaceChildren();el('answers').replaceChildren();
- rounds.forEach((_,i)=>{const t=document.createElement('span');t.className='tile'+(i<index?' done':i===index?' active':'');el('progress').append(t);});
- answers.forEach((label,i)=>{const b=document.createElement('button');b.type='button';b.className='answer'; const letter=document.createElement('span');letter.className='letter';letter.setAttribute('aria-hidden','true');letter.textContent=['А','Б','В'][i];const v=document.createElement('span');v.textContent=label;b.append(letter,v);b.addEventListener('click',()=>choose(i));el('answers').append(b);});
- el('question').focus();
+ backdrop();
+ for(const o of objs){
+  if(o.kind==='box'&&!o.done){xy(o.x-25,FLOOR-64,50,63,'#e6a275',colors.ink);line([[o.x-24,FLOOR-63],[o.x+24,FLOOR-4],[o.x+24,FLOOR-63],[o.x-24,FLOOR-4]],'#a96948',2);xy(o.x-20,FLOOR-36,40,15,'#ffe7a9');c.fillStyle=colors.ink;c.font='bold 8px system-ui';c.fillText('КАРТОН',o.x-17,FLOOR-25);}
+  if(o.kind==='socket'){xy(o.x-18,FLOOR-30,36,29,'#fff6dd',colors.ink);dot(o.x-5,FLOOR-15,2.4,colors.ink);dot(o.x+5,FLOOR-15,2.4,colors.ink);line([[o.x-20,FLOOR-39],[o.x+20,FLOOR-39]],'#b16c46',2);}
+ }
+ for(const d of dust)xy(d.x,d.y,5,4,d.color);
+ if(status==='idle'){xy(499,FLOOR-64,48,62,'#e6a275',colors.ink);c.fillStyle=colors.ink;c.font='bold 10px system-ui';c.fillText('КАРТОН',501,FLOOR-30);xy(362,FLOOR-30,35,29,'#fff6dd',colors.ink);dot(374,FLOOR-15,2.4,colors.ink);dot(384,FLOOR-15,2.4,colors.ink);}
+ paintWorker();
+ if(flash>0){c.strokeStyle='#cc622f';c.lineWidth=5;c.strokeRect(3,3,W-6,H-6);}
 }
-function choose(choice){
- if(phase!=='quiz'||locked)return;
- locked=true;
- const [,,,,correct,explain]=rounds[index],ok=choice===correct;
- if(ok)score++;
- el('score').textContent='Точки: '+score;
- [...el('answers').children].forEach((b,i)=>{b.disabled=true;if(i===correct)b.classList.add('right');else if(i===choice)b.classList.add('wrong');});
- el('feedback').classList.toggle('missed',!ok);
- el('feedbackTitle').textContent=ok?'Точно така.':'Звучи забавно, но на обект…';
- el('feedbackText').textContent=explain.replace(/^Точно\. /,'');
- el('feedback').hidden=false;
- el('next').textContent=index===rounds.length-1?'Виж резултата':'Следваща ситуация';
- el('next').hidden=false;
- el('next').focus({preventScroll:true});
- beep(ok?'ok':'no');
-}
-function begin(){index=0;score=0;view('quiz');render();beep('start');}
-function result(){
- const [title,ending]=results[score<4?0:score<8?1:2];
- el('resultTitle').textContent=title;el('total').textContent=score+' / '+rounds.length;el('ending').textContent=ending;
- el('share-status').hidden=true;el('share-text').hidden=true;
- view('result');el('resultTitle').focus();beep('ok');
-}
-el('start').addEventListener('click',begin);el('restart').addEventListener('click',begin);
-el('next').addEventListener('click',()=>{if(!locked)return;if(index===rounds.length-1){result();return;}index++;render();});
-el('sound').addEventListener('click',()=>{soundOn=!soundOn;el('sound').setAttribute('aria-pressed',String(soundOn));el('sound').textContent='Звук: '+(soundOn?'вкл.':'изкл.');if(soundOn)beep('start');});
-el('share').addEventListener('click',async()=>{const v='Взех '+score+'/'+rounds.length+' в „Намери си майстора“ на VIKO Groups. Ти как ще се справиш? '+location.origin+location.pathname;try{await navigator.clipboard.writeText(v);el('share-status').textContent='Копирано. Нищо не е публикувано.';el('share-status').hidden=false;}catch{el('share-text').value=v;el('share-text').hidden=false;el('share-text').select();}});
-el('trade').href='https://wa.me/359879464649?text='+encodeURIComponent('Здравейте, VIKO Groups! Имам професионален опит и се интересувам от съвместна работа. Специалност: … Опит и примери: …');
+function step(t){const dt=last?Math.min(.045,(t-last)/1000):0;last=t;if(status==='running')update(dt);render();requestAnimationFrame(step);}
+by('go').addEventListener('click',reset);by('pause').addEventListener('click',togglePause);by('jump').addEventListener('click',jump);by('hit').addEventListener('click',hit);
+by('sound').addEventListener('click',()=>{voice=!voice;by('sound').setAttribute('aria-pressed',String(voice));by('sound').textContent='Глас: '+(voice?'вкл.':'изкл.');if(voice)speak(0);else{if(clip)clip.pause();try{window.speechSynthesis?.cancel();}catch{}}});
+window.addEventListener('keydown',e=>{if(status!=='running'||e.repeat||e.altKey||e.ctrlKey||e.metaKey)return;
+ if(e.code==='Space'&&!['sound','pause','go'].includes(document.activeElement?.id)&&document.activeElement?.tagName!=='A'){e.preventDefault();jump();}
+ if(e.code==='ArrowUp'){e.preventDefault();jump();}if(e.code==='KeyX'){e.preventDefault();hit();}});
+document.addEventListener('visibilitychange',()=>{if(document.hidden&&status==='running')togglePause();});
+by('trade').href='https://wa.me/359879464649?text='+encodeURIComponent('Здравейте, VIKO Groups! Имам професионален опит и се интересувам от съвместна работа. Специалност: … Опит и примери: …');
+hud();render();requestAnimationFrame(step);
 </script></body></html>
