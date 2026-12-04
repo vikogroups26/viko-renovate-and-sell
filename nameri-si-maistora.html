@@ -1,16 +1,28 @@
 <!doctype html><html lang="bg"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="theme-color" content="#172e39"><title>Майстор Всичко Мога | VIKO Groups</title><meta name="description" content="Тичай с Майстор Всичко Мога. Прескачай контактите и разбивай картонените стени. Миниигра на VIKO Groups."><style>
 *{box-sizing:border-box}[hidden]{display:none!important}html{background:#172e39;color:#fff4d8;font:16px/1.45 system-ui,-apple-system,Arial,sans-serif}body{margin:0}main{width:min(950px,100%);margin:auto;padding:16px 18px 26px}.brand{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}.brand a{color:inherit;text-decoration:none;font-weight:840;letter-spacing:.1em}.eyebrow{margin:0;color:#ffbe7a;font-size:.86rem;font-weight:850;letter-spacing:.095em;text-transform:uppercase}.game-title{font:400 clamp(2.45rem,6.6vw,4.7rem)/.97 Georgia,serif;letter-spacing:-.04em;margin:4px 0 8px}p{margin:5px 0 12px}.intro{max-width:62ch}.stage{position:relative;background:#f7e5b7;border:2px solid #e6c982;border-radius:4px;overflow:hidden}.stage canvas{display:block;width:100%;height:auto;aspect-ratio:700/315}.pillars{display:flex;gap:12px;justify-content:space-between;padding:8px 10px;background:#ffeac4;color:#172e39;font-weight:850;font-variant-numeric:tabular-nums}.say{display:flex;align-items:center;min-height:55px;gap:9px;padding:8px 10px;background:#fff2da;color:#172e39;font-weight:800;border-top:1px solid #ac8971}.say::before{content:"";flex:none;width:9px;height:9px;border-radius:50%;background:#c9542e}.say p{margin:0}.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px;margin-top:8px}.key,.primary,.quiet,.links a{font:inherit;font-weight:800;min-height:46px;cursor:pointer;border:1px solid #f3d9aa;border-radius:4px;padding:8px 14px;text-decoration:none;display:inline-flex;align-items:center;justify-content:center;text-align:center;background:#314f58;color:#fff7e4}.key{min-height:51px;touch-action:manipulation}.hit,.primary{background:#ffb66d;color:#172e39;border-color:#ffb66d}.key:disabled{opacity:.55;cursor:default}.quiet{background:transparent}.row,.links{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin:11px 0}.hint{font-size:.9rem;color:#ffe8b8}.result{padding:10px 12px;margin:12px 0 0;background:#fff0ce;color:#172e39;border-left:5px solid #ef864c}.result h2{margin:0;font:400 2rem/1.08 Georgia,serif}.result p{margin:4px 0}.result .links a{font-size:.9rem}.links a,.secondary-link{color:#fff4d8}.secondary-link:hover{color:#ffc383}button:focus-visible,a:focus-visible{outline:3px solid #ffd783;outline-offset:3px}kbd{font-size:.9em}
 @media(max-width:620px){main{padding:10px 10px 18px}.game-title{font-size:clamp(2rem,8vw,3rem)}.intro{margin-bottom:8px;font-size:.93rem}.brand{margin-bottom:9px}.say{min-height:48px}.row .primary{flex:1}.pillars{font-size:.91rem;padding:6px 9px}.hint{margin-top:5px}}
+.myst{margin:12px 0;background:#fff0ce;color:#172e39;border:2px solid #ef864c;padding:14px 15px;border-radius:4px}.myst h2{font:400 clamp(1.75rem,5vw,2.4rem)/1.06 Georgia,serif;margin:0 0 8px}.myst .case-title{color:#7d3b20;margin-bottom:8px}.myst-notes{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px;list-style:none;padding:0;margin:12px 0}.myst-notes li{background:#fffae9;border:1px solid #b67951;padding:8px 9px;min-height:84px;line-height:1.35}.myst-notes strong{display:block;color:#763b22;font-size:.86rem;letter-spacing:.05em}.myst input{width:7.3rem;min-height:46px;color:#172e39;background:#fffaf0;border:1px solid #694c3b;font:800 1.24rem/1 system-ui;padding:7px 10px;letter-spacing:.15em}.myst output{display:block;margin:7px 0;font-weight:720;min-height:1.4em}.myst .quiet{color:#172e39;border-color:#694c3b}.myst .primary{border-color:#965e3b}.myst .winner{padding:10px 12px;border-left:4px solid #50735d;background:#e8efd9;margin-top:12px}.myst .winner p{margin:5px 0}.myst fieldset{border:0;padding:0;margin:0}.myst form label{display:block;font-weight:800}.myst .row{margin-bottom:5px}.case-btn{padding-inline:10px}.case-btn span{margin-left:7px;color:#ffbe7a}.myst-intro{font-size:.92rem;margin:5px 0;color:#ffe8b8}
+@media(max-width:620px){.myst-notes{grid-template-columns:1fr}.myst-notes li{min-height:0}.case-btn{flex:1}.myst h2{letter-spacing:-.02em}}
 </style></head><body><main>
 <header class="brand"><a href="/">VIKO GROUPS</a><button type="button" class="quiet" id="sound" aria-pressed="false">Глас: изкл.</button></header>
 <p class="eyebrow">Миниигра «Намери си майстора»</p><h1 class="game-title">Майстор Всичко Мога</h1>
-<p class="intro">Прескачай контактите. Разбивай <strong>картонените</strong> стени. И не вярвай на човек, който дава оферта, докато тича.</p>
+<p class="intro">Прескачай контактите, разбивай <strong>картонените</strong> стени и търси три тайни бележки. Някой е скрил рулетката на Майстор Всичко Мога.</p>
 <div class="stage"><div class="pillars"><span id="score">Точки: 0</span><span id="time">25 сек.</span></div>
 <canvas id="board" width="700" height="315" aria-label="Аркадна игра с тичащ майстор; контактите са препятствия, а картонът носи точки.">Играта изисква браузър с Canvas.</canvas>
 <div class="say" aria-live="polite"><p id="quote">„Без пари! Всичко мога!“</p></div></div>
 <div class="controls"><button type="button" class="key" id="jump" disabled>Скочи</button><button type="button" class="key hit" id="hit" disabled>Чук!</button></div>
-<div class="row"><button type="button" class="primary" id="go">Пусни майстора</button><button type="button" class="quiet" id="pause" hidden>Пауза</button></div>
+<div class="row"><button type="button" class="primary" id="go">Пусни майстора</button><button type="button" class="quiet" id="pause" hidden>Пауза</button><button type="button" class="quiet case-btn" id="case-open" aria-controls="mystery" aria-expanded="false">Загадката <span id="case-count">0/3</span></button></div>
 <p class="hint">На компютър: <kbd>интервал</kbd> за скок, <kbd>Х</kbd> за чук. На телефон: двата големи бутона. Това е анимация, не съвет за истински ремонти.</p>
+<section id="mystery" class="myst" hidden aria-labelledby="case-name">
+<p class="eyebrow case-title">Случай №1 · Изчезналата рулетка</p>
+<h2 id="case-name" tabindex="-1">Кой прибра рулетката?</h2>
+<p>Майсторът твърди, че може всичко. С изключение на това да си намери рулетката. На сандъка пише: <strong>„Подреди цифрите: сутрин, обед, вечер.“</strong></p>
+<ol id="case-notes" class="myst-notes" aria-label="Бележки по реда на намиране"></ol>
+<button type="button" class="quiet" id="case-hint">Намери бележка без тичане</button>
+<form id="case-codeform"><fieldset id="case-fieldset"><label for="case-code">Трицифрен код</label><div class="row"><input id="case-code" type="text" inputmode="numeric" autocomplete="off" maxlength="3" required pattern="[0-9]{3}" placeholder="•••"><button type="submit" class="primary">Отвори сандъка</button></div></fieldset></form>
+<output id="case-feedback" aria-live="polite"></output>
+<div id="case-winner" class="winner" hidden><strong>Сандъкът се отвори. Рулетката е в кашона „Да не се загуби“.</strong><p>До нея има оферта: „0 €“.</p><p>С дребния шрифт: „<strong>За изготвянето на офертата.</strong> Ремонтът е отделно.“</p><p><strong>Звание:</strong> Детектив на обекта.</p></div>
+</section>
 <section class="result" id="result" aria-live="polite" hidden><h2 id="rank"></h2><p id="record"></p><div class="links"><a id="trade" href="https://wa.me/359879464649">Майстор съм с опит</a><a href="https://forms.gle/F3M1PKhpbJUGBRSU6">Планирам ремонт</a></div></section>
 <a class="secondary-link" href="/nameri-si-maistora-viktorina.html">Предпочиташ въпросите? Играй викторината</a>
 <noscript><p>За да играеш, включи JavaScript.</p></noscript></main>
@@ -22,6 +34,29 @@ const phrases=['Без пари! Всичко мога!','Тук всичко м
 const waves=[[1,'box'],[2.8,'socket'],[4.45,'box'],[6.1,'socket'],[7.7,'box'],[9.35,'socket'],[10.9,'box'],[12.55,'box'],[14.15,'socket'],[15.75,'box'],[17.45,'socket'],[19,'box'],[20.55,'socket'],[22.1,'box']];
 const colors={ink:'#253545',paper:'#f9e9c2',green:'#556e62',orange:'#e88e49',apricot:'#ffc075'};
 let status='idle',elapsed=0,score=0,y=0,vy=0,swing=0,flash=0,spawned=0,last=0,objs=[],dust=[],voice=false,clip,ac=null,voiceTick=0;
+const clueList=[
+ ['ОБЕД','„До петък е готово!“ Ако понеделник е №1, кой номер е петък?'],
+ ['ВЕЧЕР','„Още една седмица, шефе!“ Колко дни добави?'],
+ ['СУТРИН','„Само един контакт.“ На скицата има две дупки и три удивителни. Брой само дупките.']
+];
+let notesFound=0,caseSolved=false;
+function refreshNotes(){
+ by('case-count').textContent=notesFound+'/3';
+ const list=by('case-notes');list.replaceChildren();
+ clueList.forEach(([moment,clue],i)=>{const li=document.createElement('li');const lead=document.createElement('strong');lead.textContent=i<notesFound?moment:'СКРИТА БЕЛЕЖКА';const body=document.createElement('span');body.textContent=i<notesFound?clue:'Разбий картонена стена или натисни бутона за бележка.';li.append(lead,body);list.append(li);});
+ by('case-hint').hidden=notesFound===clueList.length;
+}
+function findClue(){
+ if(notesFound>=clueList.length)return false;
+ notesFound++;refreshNotes();return true;
+}
+by('case-open').addEventListener('click',()=>{const panel=by('mystery'),opening=panel.hidden;panel.hidden=!opening;by('case-open').setAttribute('aria-expanded',String(opening));if(opening){if(status==='running')togglePause();by('case-name').focus();}});
+by('case-hint').addEventListener('click',()=>{if(findClue()){by('case-feedback').textContent='Намерена бележка: '+clueList[notesFound-1][0].toLowerCase()+'.';if(notesFound===clueList.length)by('case-code').focus();}});
+by('case-codeform').addEventListener('submit',e=>{e.preventDefault();if(caseSolved)return;const input=by('case-code'),code=input.value.trim();
+ if(code==='257'){caseSolved=true;by('case-winner').hidden=false;by('case-fieldset').disabled=true;by('case-feedback').textContent='Случаят е разкрит!';sound('jump');}
+ else{by('case-feedback').textContent='Сандъкът потропа: „Не съм аз.“ Провери реда сутрин, обед, вечер.';input.select();}
+});
+refreshNotes();
 function say(line){by('quote').textContent='„'+line+'“';}
 function sound(kind){if(!voice)return;try{const A=window.AudioContext||window.webkitAudioContext;if(!A)return;ac ||= new A();if(ac.state==='suspended')ac.resume().catch(()=>{});const t=ac.currentTime;const o=ac.createOscillator(),g=ac.createGain();o.type=kind==='hit'?'triangle':'sine';o.frequency.setValueAtTime(kind==='hit'?180:510,t);o.frequency.exponentialRampToValueAtTime(kind==='hit'?65:330,t+.1);g.gain.setValueAtTime(.055,t);g.gain.exponentialRampToValueAtTime(.001,t+.15);o.connect(g);g.connect(ac.destination);o.start(t);o.stop(t+.16);}catch{}}
 function speak(i){
@@ -31,7 +66,7 @@ function speak(i){
  try{clip=new Audio('/assets/viko-run-voice-'+i+'.mp3');clip.volume=.69;clip.play().catch(()=>{});}catch{}
 }
 function hud(){by('score').textContent='Точки: '+score;by('time').textContent=Math.max(0,Math.ceil(LIMIT-elapsed))+' сек.';}
-function reset(){elapsed=score=y=vy=swing=flash=spawned=voiceTick=0;objs=[];dust=[];last=0;status='running';by('result').hidden=true;by('go').hidden=true;by('pause').hidden=false;by('pause').textContent='Пауза';by('jump').disabled=by('hit').disabled=false;hud();speak(0);}
+function reset(){by('mystery').hidden=true;by('case-open').setAttribute('aria-expanded','false');elapsed=score=y=vy=swing=flash=spawned=voiceTick=0;objs=[];dust=[];last=0;status='running';by('result').hidden=true;by('go').hidden=true;by('pause').hidden=false;by('pause').textContent='Пауза';by('jump').disabled=by('hit').disabled=false;hud();speak(0);}
 function togglePause(){if(status==='running'){status='paused';by('pause').textContent='Продължи';by('jump').disabled=by('hit').disabled=true;}else if(status==='paused'){status='running';last=0;by('pause').textContent='Пауза';by('jump').disabled=by('hit').disabled=false;}}
 function finish(){status='done';by('pause').hidden=true;by('go').hidden=false;by('go').textContent='Още един курс';by('jump').disabled=by('hit').disabled=true;by('result').hidden=false;by('rank').textContent=score>=16?'Бригадир на картона':score>=7?'Майстор на втория опит':'Чирак с големи обещания';by('record').textContent=score+' точки. „Тук всичко мога“ е реплика, не оферта.';say('И това ли било включено?');}
 function jump(){if(status==='running'&&y===0){vy=-530;sound('jump');}}
@@ -50,7 +85,7 @@ function update(dt){
  for(const o of objs){
   const before=o.x;o.x-=speed*dt;
   if(o.done)continue;
-  if(o.kind==='box'&&o.x>P-8&&o.x<P+119&&swing>.028&&y>-85){o.done=true;score+=2;burst(o.x,FLOOR-38);say('Картонът падна. Сметката остана.');hud();}
+  if(o.kind==='box'&&o.x>P-8&&o.x<P+119&&swing>.028&&y>-85){o.done=true;score+=2;burst(o.x,FLOOR-38);say(findClue()?'Намери бележка! Открити: '+notesFound+'/3.':'Картонът падна. Сметката остана.');hud();}
   if(o.kind==='socket'&&before>P+17&&o.x<=P+17){o.done=true;if(y<-34){score++;say('Контактът оцеля. И бюджетът засега.');}else{flash=.38;score=Math.max(0,score-1);say('Контактът: „Прескочи ме, шефе!“');}hud();}
  }
  objs=objs.filter(o=>o.x>-85);
@@ -92,7 +127,7 @@ function backdrop(){
 function render(){
  backdrop();
  for(const o of objs){
-  if(o.kind==='box'&&!o.done){xy(o.x-25,FLOOR-64,50,63,'#e6a275',colors.ink);line([[o.x-24,FLOOR-63],[o.x+24,FLOOR-4],[o.x+24,FLOOR-63],[o.x-24,FLOOR-4]],'#a96948',2);xy(o.x-20,FLOOR-36,40,15,'#ffe7a9');c.fillStyle=colors.ink;c.font='bold 8px system-ui';c.fillText('КАРТОН',o.x-17,FLOOR-25);}
+  if(o.kind==='box'&&!o.done){xy(o.x-25,FLOOR-64,50,63,'#e6a275',colors.ink);line([[o.x-24,FLOOR-63],[o.x+24,FLOOR-4],[o.x+24,FLOOR-63],[o.x-24,FLOOR-4]],'#a96948',2);xy(o.x-20,FLOOR-36,40,15,'#ffe7a9');c.fillStyle=colors.ink;c.font='bold 8px system-ui';c.fillText(notesFound<3?'? КАРТОН':'КАРТОН',o.x-18,FLOOR-25);}
   if(o.kind==='socket'){xy(o.x-18,FLOOR-30,36,29,'#fff6dd',colors.ink);dot(o.x-5,FLOOR-15,2.4,colors.ink);dot(o.x+5,FLOOR-15,2.4,colors.ink);line([[o.x-20,FLOOR-39],[o.x+20,FLOOR-39]],'#b16c46',2);}
  }
  for(const d of dust)xy(d.x,d.y,5,4,d.color);
@@ -103,7 +138,7 @@ function render(){
 function step(t){const dt=last?Math.min(.045,(t-last)/1000):0;last=t;if(status==='running')update(dt);render();requestAnimationFrame(step);}
 by('go').addEventListener('click',reset);by('pause').addEventListener('click',togglePause);by('jump').addEventListener('click',jump);by('hit').addEventListener('click',hit);
 by('sound').addEventListener('click',()=>{voice=!voice;by('sound').setAttribute('aria-pressed',String(voice));by('sound').textContent='Глас: '+(voice?'вкл.':'изкл.');if(voice)speak(0);else{if(clip)clip.pause();try{window.speechSynthesis?.cancel();}catch{}}});
-window.addEventListener('keydown',e=>{if(status!=='running'||e.repeat||e.altKey||e.ctrlKey||e.metaKey)return;
+window.addEventListener('keydown',e=>{if(status!=='running'||e.repeat||e.altKey||e.ctrlKey||e.metaKey||['INPUT','TEXTAREA'].includes(document.activeElement?.tagName))return;
  if(e.code==='Space'&&!['sound','pause','go'].includes(document.activeElement?.id)&&document.activeElement?.tagName!=='A'){e.preventDefault();jump();}
  if(e.code==='ArrowUp'){e.preventDefault();jump();}if(e.code==='KeyX'){e.preventDefault();hit();}});
 document.addEventListener('visibilitychange',()=>{if(document.hidden&&status==='running')togglePause();});
