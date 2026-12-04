@@ -4,11 +4,14 @@
 *{box-sizing:border-box}[hidden]{display:none!important}:root{--ink:#152f33;--paper:#f9f4e4;--lime:#d8f287;--salmon:#ffad7b;--night:#142d32;--tile:#496d68}html{background:var(--night);color:var(--paper);font:16px/1.45 system-ui,-apple-system,Arial,sans-serif}body{margin:0}button,a,input{font:inherit}button{cursor:pointer}button:disabled{cursor:default}main{max-width:1100px;margin:auto;padding:16px 22px 34px}.brand{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:3px 0 15px}.brand a{color:inherit;text-decoration:none;letter-spacing:.13em;font-weight:840}.brand .small{color:#d2dfb6;font-size:.84rem;text-align:right}.steps{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:4px;padding:0;list-style:none;margin:0 0 12px}.steps li{border:1px solid #709290;color:#dfead4;text-align:center;padding:7px 3px;font-size:.86rem;font-weight:760}.steps .active{color:var(--night);background:var(--lime);border-color:var(--lime)}.steps .done{background:#365652;border-color:#769a86}.card{background:var(--paper);color:var(--ink);border:1px solid #b1b697}.brief{padding:27px 30px 21px}.eyebrow{letter-spacing:.09em;text-transform:uppercase;font-size:.83rem;font-weight:850;margin:0 0 8px;color:#865136}.brief h1,h2{font:400 clamp(2.6rem,6.1vw,5.4rem)/.97 Georgia,serif;letter-spacing:-.043em;margin:0 0 12px}.brief p:not(.eyebrow),.level p{max-width:62ch;margin:0 0 12px}.cta,.light,.small-btn{font-weight:780;display:inline-flex;align-items:center;justify-content:center;text-align:center;min-height:45px;padding:8px 13px;border:1px solid var(--ink);color:var(--ink);text-decoration:none}.cta{background:var(--lime);box-shadow:3px 3px 0 var(--ink)}.light,.small-btn{background:transparent}.cta:disabled{background:#eee9d9;box-shadow:none;color:#4f5750;border-color:#949d92}.row{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:12px}.level{padding:20px 25px 24px}.level h2{font-size:clamp(2rem,4.4vw,3.8rem)}.room{position:relative;width:100%;margin:12px 0;overflow:hidden;background:#d8b27f;border:1px solid #223c3e}.room svg{display:block;width:100%;height:auto}.target{position:absolute;transform:translate(-50%,-50%);width:46px;height:46px;padding:0;border:2px solid #172e33;border-radius:50%;background:#ffde9d;color:#172e33;font-weight:920;font-size:1.04rem;box-shadow:0 0 0 4px #fff0c678;display:grid;place-items:center}.target[data-found="1"]{background:var(--lime);box-shadow:none}.target:hover{background:#fff8d0}.info{display:flex;gap:12px;align-items:flex-start;background:#e6ead1;border-left:4px solid #5c7d64;padding:10px 12px;margin:9px 0;min-height:49px}.info p{margin:0}.info strong{display:block}.banter{color:#613920;font-style:italic;display:block;margin-top:7px}.labels{display:flex;gap:7px;flex-wrap:wrap;list-style:none;padding:0;margin:6px 0}.labels li{font-size:.87rem;font-weight:750;border:1px solid #7f9d79;background:#e6efd3;padding:4px 8px}.toast{font-weight:760;margin:9px 0!important;min-height:24px}.meter{display:flex;gap:10px;align-items:center;font-weight:820;margin:6px 0 10px}.tokens{height:8px;background:#d6d3bc;flex:1;max-width:320px}.tokens span{display:block;background:#638369;height:100%;width:100%;transition:width .15s}.budget-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}.job{min-height:64px;display:grid;grid-template-columns:1fr auto;align-items:center;gap:8px;text-align:left;background:#fff9e9;color:var(--ink);border:1px solid #7a8e7c;padding:8px 10px;font-weight:750}.job[aria-pressed=true]{background:#e2efc0;border:2px solid #527258;padding:7px 9px}.cost{font-size:.88rem;color:#42574e}.note{font-size:.88rem!important;color:#42544b}.compare{position:relative;overflow:hidden;aspect-ratio:16/10;isolation:isolate;background:#9c8060;--split:55%;margin:12px 0}.compare img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}.before{clip-path:inset(0 calc(100% - var(--split)) 0 0)}.bar{position:absolute;top:0;bottom:0;left:var(--split);width:3px;background:white;transform:translateX(-1px);pointer-events:none}.tag{position:absolute;top:10px;background:#172e33;color:white;padding:5px 8px;font-size:.83rem;font-weight:800;pointer-events:none}.tag.prev{left:10px}.tag.post{right:10px}.sliderlabel{display:flex;align-items:center;gap:12px;flex-wrap:wrap;font-weight:750}.sliderlabel input{flex:1;min-width:125px;min-height:42px;accent-color:#527258}.focusable:focus-visible,button:focus-visible,a:focus-visible,input:focus-visible{outline:3px solid #b15a30;outline-offset:3px}.dark-note{margin-top:13px;font-size:.85rem;color:#d4dfca}
 @media(max-width:640px){main{padding:12px 10px 24px}.brief{padding:18px 14px}.level{padding:15px 12px 18px}.brief h1{font-size:clamp(2.6rem,11vw,3.5rem)}.target{width:44px;height:44px}.room{margin:9px 0}.steps li{font-size:.79rem}.budget-grid{grid-template-columns:1fr}.row{gap:7px}.brand{padding-bottom:10px}.room svg{aspect-ratio:640/416}.dark-note{margin-top:10px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
-</style></head>
+.game-stage{background:#e2ebcc;overflow:hidden;border:1px solid #718c77;padding:10px 12px 12px;margin:12px 0}.ticket-bar{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:8px;font-size:.84rem;font-weight:840}.dots{display:flex;gap:4px;align-items:center}.dots span{display:block;width:13px;height:7px;background:#a5b09c}.dots span.active{background:#965036}.dots span.good{background:#427352}.dots span.miss{background:#b26c4f}.proposal{display:grid;grid-template-columns:94px minmax(0,1fr);gap:12px;align-items:center;min-height:130px;padding:13px;background:#fff2d6;border:1px solid #8e765a}.proposal-symbol{width:85px;height:85px;display:grid;place-items:center;background:#ffca91;border:1px solid #aa6e47;border-radius:4px;font-size:2.55rem}.proposal h3{margin:0 0 5px;font:400 clamp(1.45rem,4vw,2.4rem)/1.05 Georgia,serif;letter-spacing:-.02em}.proposal p{margin:0;color:#465147}.trunk-actions{display:grid;grid-template-columns:1fr 1fr;gap:7px;margin:10px 0}.trunk-actions button{width:100%;min-height:52px;font-weight:880}.trunk-actions .trunk-btn{border:1px solid #793e29;color:#542a19;background:#ffd2af}.trunk-actions .trunk-btn:disabled{background:#e9dfce;color:#5a6255}.trunk-feedback{background:#fffaf0;border-left:4px solid #527a56;padding:8px 10px;margin-bottom:8px}.trunk-feedback.miss{border-color:#a45e42}.trunk-feedback p{margin:4px 0 0}.big-stamp{display:inline-block;font-size:.84rem;font-weight:880;letter-spacing:.05em;text-transform:uppercase}.share-draft{width:min(100%,520px);border:1px solid #7d9787;padding:8px 10px;font:inherit;color:#172e33;margin:6px 0}
+@media(min-width:641px){.game-stage{padding:14px 16px}.trunk-actions{grid-template-columns:repeat(2,minmax(0,240px))}}
+@media(max-width:425px){.proposal{grid-template-columns:55px minmax(0,1fr);padding:10px;gap:8px}.proposal-symbol{width:51px;height:54px;font-size:1.75rem}.trunk-actions button{padding:8px 5px;font-size:.91rem}}
+.proposal[data-pick=trunk]{animation:stow .3s ease-out;border-color:#a45e42;background:#f9ddc9}.proposal[data-pick=keep]{animation:approve .23s ease-out;border-color:#527258;background:#e8efd5}@keyframes stow{50%{transform:translateX(7px) rotate(1deg)}}@keyframes approve{50%{transform:scale(1.015)}}@media(prefers-reduced-motion:reduce){.proposal{animation:none!important}}</style></head>
 <body><main>
 <header class="brand"><a href="/">VIKO GROUPS</a><span class="small">Игра от хората на обекта</span></header>
-<ol class="steps" aria-label="Етапи на играта"><li data-step="1">Оглед</li><li data-step="2">Бюджет</li><li data-step="3">Преди и след</li></ol>
-<section id="intro" class="card brief"><p class="eyebrow">Интерактивен оглед</p><h1>Мисия: Спаси ремонта.</h1><p>Бай Мога каза „без пари, до петък“ и вече поръчва полилей. Преди да почне, влизаш ти. Намери три проблема и спаси бюджета за важните неща.</p><div class="row"><button id="start" type="button" class="cta">Влез в апартамента</button><span class="note">Без таймер. Без регистрация.</span></div></section>
+<ol class="steps" aria-label="Етапи на играта"><li data-step="1">Оглед</li><li data-step="2">В багажника!</li><li data-step="3">Преди и след</li></ol>
+<section id="intro" class="card brief"><p class="eyebrow">Интерактивен оглед</p><h1>Мисия: Спаси ремонта.</h1><p>Бай Мога каза „без пари, до петък“ и вече поръчва полилей. Преди да почне, влизаш ти. Намери три проблема, после реши кои „гениални“ идеи на Бай Мога отиват в багажника.</p><div class="row"><button id="start" type="button" class="cta">Влез в апартамента</button><span class="note">Без таймер. Без регистрация.</span></div></section>
 <section id="inspect" class="card level" hidden aria-labelledby="inspect-title">
 <p class="eyebrow">Етап 1 · Оглед</p><h2 id="inspect-title" class="focusable" tabindex="-1">Какво крие стаята?</h2><p>Докосни трите маркирани места. Бай Мога вече е нарекъл всяко от тях „козметика“.</p>
 <div class="room">
@@ -29,21 +32,30 @@
 <div class="info" id="inspect-info" aria-live="polite"><div><strong id="clue-title">Търси на прозореца, на стената и по пода.</strong><span id="clue-text"></span><span class="banter" id="clue-joke"></span></div></div>
 <ul id="found" class="labels" aria-label="Намерени следи"></ul><div class="row"><button class="cta" id="to-budget" type="button" disabled>Намерени: 0 от 3</button></div></section>
 <section id="budget" class="card level" hidden aria-labelledby="budget-title">
-<p class="eyebrow">Етап 2 · Решение</p><h2 id="budget-title" class="focusable" tabindex="-1">Бюджетът не е ластик.</h2><p>Имаш 10 жетона. Избери трите дейности, които решават проблемите от огледа. Бай Мога предлага първо да сложим полилея. За настроение.</p>
-<div class="meter"><span id="budget-left">Остават 10 от 10</span><div class="tokens" aria-hidden="true"><span id="tokens-bar"></span></div></div>
-<div class="budget-grid" id="jobs" role="group" aria-label="Дейности за ремонта"></div><p class="toast" id="budget-feedback" aria-live="polite"></p>
-<div class="row"><button class="cta" type="button" id="submit-budget">Провери решението</button><button class="light" type="button" id="budget-reset">Изчисти избора</button></div><p class="note" style="margin-top:14px">Жетоните са игрови, не са цени за ремонт.</p></section>
-<section id="done" class="card level" hidden aria-labelledby="done-title"><p class="eyebrow">Мисия изпълнена</p><h2 id="done-title" class="focusable" tabindex="-1">Ремонтът е спасен.</h2><p>Първо реши проблемите, после украси. Бай Мога все още държи на полилея. Сега виж какво означава „преди и след“ извън играта.</p>
+<p class="eyebrow">Етап 2 · Чистка на „гениални“ идеи</p><h2 id="budget-title" class="focusable" tabindex="-1">В багажника!</h2><p>Бай Мога ти подава по една идея. Остави полезните в ремонта и прибери останалите в багажника. Полилеят вече е запалил аварийните.</p>
+<div class="game-stage"><div class="ticket-bar"><span id="trunk-count">Идея 1 от 6</span><div class="dots" id="trunk-dots" aria-hidden="true"></div></div>
+<div class="proposal" id="trunk-card"><span class="proposal-symbol" id="trunk-symbol" aria-hidden="true"></span><div><h3 id="trunk-title" tabindex="-1" class="focusable"></h3><p id="trunk-line"></p></div></div>
+<div class="trunk-actions"><button type="button" class="cta" id="pick-keep">Остава в ремонта</button><button type="button" class="light trunk-btn" id="pick-trunk">В багажника!</button></div>
+<div class="trunk-feedback" id="trunk-feedback" aria-live="polite" hidden><strong class="big-stamp" id="trunk-stamp"></strong><p id="trunk-joke"></p></div>
+<button type="button" class="cta" id="trunk-next" hidden>Следваща идея</button></div></section>
+<section id="done" class="card level" hidden aria-labelledby="done-title"><p class="eyebrow">Мисия изпълнена</p><h2 id="done-title" class="focusable" tabindex="-1">Ремонтът е спасен.</h2><p id="done-summary"></p><p>Сега виж какво означава „преди и след“ извън играта.</p>
 <div class="compare" id="compare"><img src="/assets/viko-project/salon-sled-remonta.jpg" alt="Хол след реален ремонт на VIKO Groups"><img class="before" src="/assets/viko-project/salon-predi-remonta.jpg" alt="Същият хол преди ремонта"><div class="bar" aria-hidden="true"></div><span class="tag prev">Преди</span><span class="tag post">След</span></div>
 <label class="sliderlabel" for="slider">Покажи преди и след <input id="slider" type="range" min="0" max="100" value="55"></label><p class="note">Истински обект на VIKO Groups. Снимките са от различни ъгли и не са от стаята в играта.</p>
-<div class="row"><a class="cta" href="/ogled-predi-kaparo-sofia.html">Виж услугата за оглед</a><button type="button" id="again" class="light">Играй отначало</button></div></section>
+<div class="row"><a class="cta" href="/ogled-predi-kaparo-sofia.html">Виж услугата за оглед</a><button type="button" id="share" class="light">Копирай предизвикателството</button><button type="button" id="again" class="light">Играй отначало</button></div><p id="share-status" class="note" role="status" hidden></p><input class="share-draft" id="share-draft" readonly aria-label="Текст за копиране" hidden></section>
 <noscript><p>За да играеш, включи JavaScript.</p></noscript><footer class="dark-note">VIKO Groups · Хумор за обещанията. Сериозно отношение към ремонта.</footer></main>
 <script>
 'use strict';
 const by=id=>document.getElementById(id);
 const clues={damp:['Влага под прозореца','Запис: първо виж откъде идва влагата, после мисли за боя.','Бай Мога: „Това е цвят. Мокро градинско зелено.“'],wire:['Стара инсталация','Запис: електротехник проверява инсталацията. Нищо не разглобяваме на огледа.','Бай Мога: „Работи. Поне миналата седмица.“'],floor:['Подут под','Запис: проверява се причината и състоянието на основата преди новата настилка.','Бай Мога: „С килим ще е идеално равно.“']};
-const jobs=[['paint','Боя, за да не личи петното',3],['damp','Проверка и решение за влагата',4],['floor','Проверка и подготовка на пода',3],['light','Полилей, за да има настроение',4],['wire','Проверка на инсталацията от електротехник',3],['rug','Килим върху подутия под',2]];
-let found=new Set(),chosen=new Set(),phase='intro';
+const ideas=[
+ ['💡','Полилеят е първи.','Бай Мога: „Като светне, течът ще изглежда скъп.“',false,'Полилеят не оправя теча. Само му прави по-добро осветление.'],
+ ['💧','Намираме откъде идва влагата.','Бай Мога: „Ама аз вече отворих боята!“',true,'Боята да почака. Влагата не си тръгва от учтивост.'],
+ ['📏','Проверяваме основата под пода.','Бай Мога: „Дюшеме с релеф. Бутиково.“',true,'Първо проверка, после настилка. „3D под“ не е нужно да е буквално.'],
+ ['🧶','Хвърляме килим върху подутината.','Бай Мога: „Проблем ли? Аз виждам уют.“',false,'Килимът е свидетел, не инженер. Подът си остава подут.'],
+ ['⚡','Викаме електротехник за проверка.','Бай Мога: „Няма нужда. И лампата ми намигва.“',true,'Ако лампата намигва, не значи, че те харесва. Нека я види специалист.'],
+ ['🎨','Замазваме петното преди да видим причината.','Бай Мога: „Два слоя и никой нищо не е видял.“',false,'След следващия дъжд петното се връща. И то без да иска разрешение.']
+];
+let found=new Set(),phase='intro',index=0,score=0,locked=false,marks=[];
 const targets=[...document.querySelectorAll('.target')],stepEls=[...document.querySelectorAll('.steps li')];
 function show(phaseId){phase=phaseId;for(const id of ['intro','inspect','budget','done'])by(id).hidden=id!==phase;
  const step={intro:0,inspect:1,budget:2,done:3}[phase];
@@ -55,22 +67,42 @@ function openClue(key,b){
  const [title,tip,quip]=clues[key];
  by('clue-title').textContent=title;by('clue-text').textContent=tip;by('clue-joke').textContent=quip;
  if(!found.has(key)){found.add(key);b.dataset.found='1';b.textContent='✓';const li=document.createElement('li');li.textContent=title;by('found').append(li);}
- by('to-budget').disabled=found.size!==3;by('to-budget').textContent=found.size===3?'Подреди бюджета':('Намерени: '+found.size+' от 3');
+ by('to-budget').disabled=found.size!==3;by('to-budget').textContent=found.size===3?'Отвори багажника':('Намерени: '+found.size+' от 3');
 }
-function spent(){return jobs.reduce((sum,[key,,cost])=>sum+(chosen.has(key)?cost:0),0);}
-const jobButtons=new Map();
-function updateBudget(){
- const left=10-spent();by('budget-left').textContent='Остават '+left+' от 10';by('tokens-bar').style.width=(left*10)+'%';
- for(const [key,btn] of jobButtons)btn.setAttribute('aria-pressed',String(chosen.has(key)));
+function dots(){const d=by('trunk-dots');d.replaceChildren();ideas.forEach((_,i)=>{const m=document.createElement('span');m.className=marks[i]||(i===index?'active':'');d.append(m);});}
+function card(focus){
+ locked=false;delete by('trunk-card').dataset.pick;dots();
+ const [symbol,title,line]=ideas[index];
+ by('trunk-symbol').textContent=symbol;by('trunk-title').textContent=title;by('trunk-line').textContent=line;
+ by('trunk-count').textContent='Идея '+(index+1)+' от '+ideas.length;
+ by('pick-keep').disabled=by('pick-trunk').disabled=false;
+ by('trunk-next').hidden=true;by('trunk-feedback').hidden=true;
+ if(focus)by('trunk-title').focus();
 }
-for(const [key,label,cost] of jobs){const b=document.createElement('button');b.type='button';b.className='job';b.setAttribute('aria-pressed','false');
- const item=document.createElement('span');item.textContent=label;const num=document.createElement('span');num.className='cost';num.textContent=cost+' жетона';b.append(item,num);jobButtons.set(key,b);by('jobs').append(b);
- b.addEventListener('click',()=>{if(phase!=='budget')return;if(chosen.has(key)){chosen.delete(key);by('budget-feedback').textContent='';}else if(spent()+cost>10){by('budget-feedback').textContent='Не стигат жетоните. Махни нещо, което може да почака.';return;}else{chosen.add(key);by('budget-feedback').textContent='';}updateBudget();});}
-targets.forEach((b,i)=>b.addEventListener('click',()=>openClue(b.dataset.clue,b)));
+function choose(keep){
+ if(locked||phase!=='budget')return;locked=true;
+ const [,,,correct,quip]=ideas[index],ok=keep===correct;
+ if(ok)score++;
+ marks[index]=ok?'good':'miss';by('trunk-card').dataset.pick=keep?'keep':'trunk';dots();
+ by('pick-keep').disabled=by('pick-trunk').disabled=true;
+ by('trunk-stamp').textContent=ok?(keep?'Остава.':'В багажника.'):'Добър опит. Бай Мога спори.';
+ by('trunk-joke').textContent=quip;by('trunk-feedback').classList.toggle('miss',!ok);
+ by('trunk-feedback').hidden=false;by('trunk-next').textContent=index===ideas.length-1?'Виж истинския ремонт':'Следваща идея';
+ by('trunk-next').hidden=false;by('trunk-next').focus({preventScroll:true});
+}
+function finish(){
+ by('done-summary').textContent=score+' от '+ideas.length+' добри решения. '+(score>=5?'Бай Мога прибра полилея. Доброволно. Почти.':'Бай Мога си иска полилея обратно. Ще трябва да почака.');
+ by('share-status').hidden=true;by('share-draft').hidden=true;show('done');
+}
+targets.forEach((b)=>b.addEventListener('click',()=>openClue(b.dataset.clue,b)));
 by('start').addEventListener('click',()=>show('inspect'));
-by('to-budget').addEventListener('click',()=>{if(found.size===3){updateBudget();show('budget');}});
-by('budget-reset').addEventListener('click',()=>{chosen.clear();by('budget-feedback').textContent='';updateBudget();});
-by('submit-budget').addEventListener('click',()=>{if(phase!=='budget')return;if(['damp','wire','floor'].every(key=>chosen.has(key))){show('done');}else if(!chosen.size){by('budget-feedback').textContent='Избери дейности, преди да изпратиш майстора на обекта.';}else{by('budget-feedback').textContent='Бай Мога вече отвори кашона с полилея. Върни се към трите следи от огледа.';}});
+by('to-budget').addEventListener('click',()=>{if(found.size===3){index=score=0;marks=[];show('budget');card(false);}});
+by('pick-keep').addEventListener('click',()=>choose(true));
+by('pick-trunk').addEventListener('click',()=>choose(false));
+by('trunk-next').addEventListener('click',()=>{if(!locked||phase!=='budget')return;if(index===ideas.length-1)finish();else{index++;card(true);}});
 by('slider').addEventListener('input',e=>by('compare').style.setProperty('--split',e.target.value+'%'));
-by('again').addEventListener('click',()=>{found.clear();chosen.clear();targets.forEach((b,i)=>{delete b.dataset.found;b.textContent=i+1;});by('clue-title').textContent='Търси на прозореца, на стената и по пода.';by('clue-text').textContent='';by('clue-joke').textContent='';by('found').replaceChildren();by('to-budget').disabled=true;by('to-budget').textContent='Намерени: 0 от 3';by('budget-feedback').textContent='';by('slider').value=55;by('compare').style.setProperty('--split','55%');updateBudget();show('intro');});
+by('share').addEventListener('click',async()=>{const line='Спасих ремонта от Бай Мога: '+score+'/'+ideas.length+'. Пробвай и ти: '+location.origin+location.pathname+location.search;
+ try{await navigator.clipboard.writeText(line);by('share-status').textContent='Копирано. Нищо не е публикувано.';by('share-status').hidden=false;}catch{by('share-draft').value=line;by('share-draft').hidden=false;by('share-draft').select();}});
+by('again').addEventListener('click',()=>{found.clear();marks=[];index=score=0;locked=false;targets.forEach((b,i)=>{delete b.dataset.found;b.textContent=i+1;});
+ by('clue-title').textContent='Търси на прозореца, на стената и по пода.';by('clue-text').textContent='';by('clue-joke').textContent='';by('found').replaceChildren();by('to-budget').disabled=true;by('to-budget').textContent='Намерени: 0 от 3';by('slider').value=55;by('compare').style.setProperty('--split','55%');show('intro');});
 </script></body></html>
