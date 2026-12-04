@@ -32,6 +32,8 @@
 <meta property="og:image:height" content="1100">
 <meta property="og:image:alt" content="Хол и кухня след ремонт на VIKO Groups">
 <meta name="twitter:card" content="summary_large_image">
+<link rel="stylesheet" href="/viko-chat.css">
+<script src="/viko-chat.js" defer></script>
 </head><body>
 <a class="skip" href="#main">Към съдържанието</a>
 <header><div class="brand">VIKO GROUPS<small>RENOVATE &amp; SELL</small></div><nav aria-label="Основна навигация"><a href="#services">Услуги</a><a href="#projects">Трансформации</a><a href="#calculator">Калкулатор</a><a class="btn" href="#contact">Запитване</a></nav></header>
@@ -84,4 +86,20 @@ elements.forEach((element,i)=>{element.textContent=valid?fmt.format(results[i]):
 elements[3].style.color=valid?(net>=before?'#27664a':'#a33b35'):'';
 error.hidden=valid;}
 fields.forEach(field=>field.addEventListener('input',calc));calc();})();
-</script></body></html>
+</script>
+<details class="viko-chat" id="viko-chat">
+<summary aria-controls="viko-chat-panel"><svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M20 11.5a7.5 7.5 0 0 1-7.5 7.5H5l1.5-3A7.5 7.5 0 1 1 20 11.5Z"/></svg><span>Чат с VIKO</span></summary>
+<section class="viko-chat-panel" id="viko-chat-panel" aria-labelledby="viko-chat-title">
+<div class="viko-chat-heading"><h2 id="viko-chat-title">С какво да помогнем?</h2><button type="button" class="viko-chat-close" aria-label="Затвори чата" hidden>×</button></div>
+<p class="viko-chat-note">Изберете тема. Съобщението изпращате вие в WhatsApp, а отговаря екипът на VIKO Groups.</p>
+<div class="viko-chat-topics" role="group" aria-label="Тема на запитването" hidden>
+<button type="button" data-topic="repair" aria-pressed="false">Ремонт</button>
+<button type="button" data-topic="visit" aria-pressed="false">Оглед преди покупка</button>
+<button type="button" data-topic="sell" aria-pressed="false">Продажба на имот</button>
+</div>
+<p class="viko-chat-answer" aria-live="polite" hidden></p>
+<div class="viko-chat-links">
+<a class="viko-chat-wa" href="https://wa.me/359879464649">Пиши в WhatsApp</a><a href="https://forms.gle/F3M1PKhpbJUGBRSU6">Форма за запитване</a>
+</div></section>
+</details>
+</body></html>
