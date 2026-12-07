@@ -1,0 +1,21 @@
+.viko-site-header{position:relative;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:17px max(5vw,16px);border-bottom:1px solid #d6cdbd;line-height:1.35}
+.viko-site-header a{font:inherit;text-decoration:none;color:inherit}
+.viko-site-header .viko-site-brand{flex:none;font:700 22px/1.1 Georgia,serif;letter-spacing:1.4px}
+.viko-site-header .viko-site-brand small{display:block;margin-top:5px;font:700 9px/1.2 system-ui,sans-serif;letter-spacing:2px}
+.viko-site-header .viko-nav-wide{display:flex;flex-wrap:wrap;justify-content:flex-end;align-items:center;gap:6px 18px;font:600 14px/1.35 system-ui,sans-serif}
+.viko-site-header .viko-nav-wide a{display:inline-flex;align-items:center;min-height:44px}
+.viko-site-header a:hover,.viko-site-header a[aria-current=page]{text-decoration:underline;text-underline-offset:4px}
+.viko-site-header :focus-visible{outline:2px solid #305d47;outline-offset:3px}
+.viko-site-header .viko-nav-request{background:#234338;color:#fff;padding:0 15px;border-radius:4px}
+.viko-site-header .viko-nav-toggle{display:none}
+@media(max-width:740px){
+ .viko-site-header .viko-nav-wide{display:none}
+ .viko-site-header .viko-nav-toggle{display:block}
+ .viko-site-header .viko-nav-toggle>summary{display:flex;align-items:center;gap:7px;cursor:pointer;min-height:44px;list-style:none;padding:0 10px;border:1px solid #bcb3a4;border-radius:4px;font:700 14px/1 system-ui,sans-serif}
+ .viko-site-header summary::-webkit-details-marker{display:none}
+ .viko-site-header .viko-nav-icon{width:17px;height:13px;border-block:2px solid;display:inline-grid;align-items:center}
+ .viko-site-header .viko-nav-icon::after{content:"";border-top:2px solid}
+ .viko-site-header .viko-nav-toggle:not([open]) .viko-nav-mobile{display:none}
+ .viko-site-header .viko-nav-mobile{position:absolute;z-index:10;top:100%;left:0;right:0;display:grid;gap:4px;background:#f7f4ed;border-bottom:1px solid #d6cdbd;box-shadow:0 10px 20px #182b3c18;padding:8px 16px 12px;font:600 15px/1.35 system-ui,sans-serif}
+ .viko-site-header .viko-nav-mobile a{display:flex;align-items:center;min-height:44px;padding:0 12px}
+}
